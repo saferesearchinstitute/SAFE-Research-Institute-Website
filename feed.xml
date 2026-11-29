@@ -5,8 +5,18 @@
   <link href="https://saferi.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://saferi.org/library" rel="alternate" type="text/html"/>
   <id>https://saferi.org/</id>
-  <updated>2026-03-14T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author><name>SAFE Research Institute</name></author>
+  <entry>
+    <title>Data centers: what a county or city is deciding when one applies</title>
+    <link href="https://saferi.org/library/data-centers-local-decisions" rel="alternate" type="text/html"/>
+    <link href="https://saferi.org/library/pdf/data-centers-local-decisions.pdf" rel="enclosure" type="application/pdf"/>
+    <id>https://saferi.org/library/data-centers-local-decisions</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="Report"/>
+    <summary>A data center application asks a county or city to decide about land, noise, water and local taxes, while the largest cost question, who pays for new power supply, is settled by state utility regulators.</summary>
+  </entry>
   <entry>
     <title>Scientific Integrity in Public Health Research: A Policy Analysis</title>
     <link href="https://saferi.org/library/scientific-integrity-research-act" rel="alternate" type="text/html"/>
