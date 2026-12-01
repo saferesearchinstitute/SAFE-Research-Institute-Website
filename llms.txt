@@ -4,6 +4,10 @@
 
 Each document below is available as a web page, a PDF and a clean markdown file. The markdown links are listed here.
 
+## Reports
+
+- [Data centers: what a county or city is deciding when one applies](https://saferi.org/library/data-centers-local-decisions.md): A data center application asks a county or city to decide about land, noise, water and local taxes, while the largest cost question, who pays for new power supply, is settled by state utility regulators.
+
 ## Model policy documents
 
 - [Scientific Integrity in Public Health Research: A Policy Analysis](https://saferi.org/library/scientific-integrity-research-act.md): Establishes protections for state-funded public health researchers against political interference, mandates transparent research methodology and timely publication of findings, prohibits suppression or alteration of scientific conclusions for political purposes, and creates enforceable whistleblower protections for researchers who report violations.
