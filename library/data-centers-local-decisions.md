@@ -1,7 +1,7 @@
-# Data centers: what a county or city is deciding when one applies
+# Data centers: what local governments decide, and what the evidence shows
 
 Report. SAFE Research Institute, Science and Freedom for Everyone Foundation.
-Published November 30, 2026. Version 1.0.
+Published December 14, 2026. Version 1.0.
 License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 Page: https://saferi.org/library/data-centers-local-decisions
 PDF: https://saferi.org/library/pdf/data-centers-local-decisions.pdf
@@ -260,10 +260,10 @@ By type: 13 prohibitions above a size threshold (most often 25 megawatts), 7 tem
 | Florida | City of Edgewater | Charter amendment prohibiting new data centers, including cloud, artificial intelligence, cryptocurrency-mining and colocation facilities | Ban | Yes |
 | Illinois | City of Bloomington Township | Advisory question, adopted: supports a moratorium on large-scale data centers | Advisory (not binding) | Yes |
 | Illinois | Morgan County | Advisory question, adopted: supports county restrictions on data centers | Advisory (not binding) | No (unofficial tally) |
-| Kansas | City of Americus | Prohibits high-impact data centers and large battery storage systems | Ban | No (page labeled unofficial) |
+| Kansas | City of Americus | Prohibits high-impact data centers and large battery storage systems | Ban | Yes |
 | Kansas | City of El Dorado | Prohibits data centers over 10 megawatts and large battery storage systems for ten years | Ban above a size threshold | Yes |
-| Kansas | City of Emporia | Prohibits data centers that draw more than 10 megawatts or use more than 100,000 gallons of water a day, in every zoning district | Ban above a size threshold | No (page labeled unofficial) |
-| Kansas | City of Ottawa | Prohibits data centers that use more than 25 megawatts | Ban above a size threshold | No (page labeled unofficial) |
+| Kansas | City of Emporia | Prohibits data centers that draw more than 10 megawatts or use more than 100,000 gallons of water a day, in every zoning district | Ban above a size threshold | Yes |
+| Kansas | City of Ottawa | Prohibits data centers that use more than 25 megawatts | Ban above a size threshold | Yes |
 | Maine | Town of Brownfield | Pauses data centers of 5,000 square feet or more for 180 days, effective from September 16, 2026 | Temporary pause | Yes |
 | Maine | Town of Eliot | Pauses all data center applications for 180 days and directs town boards to draft rules | Temporary pause | Yes |
 | Maine | Town of Freedom | Temporary moratorium: no data center may be sited and town officials may not act on applications | Temporary pause | Yes |
@@ -294,7 +294,7 @@ Sources: official county and town results pages where marked; otherwise a privat
 
 Fourteen other local measures on data centers were decided the same day and not adopted: six would have permitted a specific project or allowed data centers as a land use (five in Ohio, one in Nevada), one would have required an independent review before approval (North Dakota), and seven were advisory questions on whether to allow data centers (Illinois, New Jersey and Ohio).
 
-Three points for a reader comparing this table with other published counts. Ballotpedia counts 41 measures on that date and the private list counts 47; the six extra were placed on the agenda by local governing bodies in Kansas, Maine and New Jersey, and this table includes them. Ballotpedia's own list could not be opened, so which measures it counted was inferred from its published state and category totals. And 11 of the 33 results in the table rest on unofficial tallies, because the official results were not yet posted, could not be read, or were labeled unofficial when checked on November 28, 2026.
+Three points for a reader comparing this table with other published counts. Ballotpedia counts 41 measures on that date and the private list counts 47; the six extra were placed on the agenda by local governing bodies in Kansas, Maine and New Jersey, and this table includes them. Ballotpedia's own list could not be opened, so which measures it counted was inferred from its published state and category totals. And 8 of the 33 results in the table rest on unofficial tallies, because the official county or town results pages could not be read when checked on December 14, 2026. All 33 are reported as adopted.
 
 ## Methods
 
@@ -304,7 +304,7 @@ Three points for a reader comparing this table with other published counts. Ball
 
 **Electricity tables (Figures 2 to 4).** Data are the EIA Form EIA-861 detailed files for 2019 through 2025; EIA lists the 2025 data as final, released October 7, 2026 [6]. State totals sum megawatt-hours sold under bundled service, energy-only service and Texas retail providers, which reproduces EIA's own published totals exactly: the national figures for 2019 to 2021 and every state's commercial and total sales for 2019. Utility figures sum megawatt-hours carried on a utility's own wires (bundled plus delivery-only). The residential price comparison uses bundled-service utilities with at least 100,000 megawatt-hours of residential sales in both 2019 and 2025 and some business sales in 2019 (933 utilities); price is residential revenue divided by residential sales; prices are nominal. Code: `scripts/11_dc_eia_tables.py` and `scripts/12_dc_figures.py`. Every figure has its data table saved beside it.
 
-**Local measures (Table 5).** The table starts from Ballotpedia's published counts and a privately maintained measure-level list, reconciled by state and category. Results were checked against official county or town pages where those pages could be read. Descriptions are condensed from the list's summary of each measure; the measure texts themselves were not opened.
+**Local measures (Table 5).** The table starts from Ballotpedia's published counts and a privately maintained measure-level list, reconciled by state and category. Results were checked against official county or town pages where those pages could be read, on November 28 and again on December 14, 2026. Descriptions are condensed from the list's summary of each measure; the measure texts themselves were not opened.
 
 **Other figures.** Figures 1 and 5 to 8 reproduce values printed in the cited documents. Figure 1 shows only values printed in the laboratory's text, since neither edition publishes its annual series as a table.
 
@@ -326,7 +326,7 @@ Three points for a reader comparing this table with other published counts. Ball
 
 ## Conflicts of interest
 
-The author declares no conflicts of interest. No outside funding supported this report.
+The author owns Priori Intelligence, a research and consulting company. No Priori Intelligence data, tools or funding were used in this report. The author is also President of SAFE Action, a separate 501(c)(4) organization. No outside funding supported this report.
 
 ## Appendix
 
@@ -402,4 +402,4 @@ The author declares no conflicts of interest. No outside funding supported this 
 
 ---
 
-Suggested citation: Gregory M. Newkirk, Ph.D.. (2026). Data centers: what a county or city is deciding when one applies (Report, version 1.0). Science and Freedom for Everyone Foundation. https://saferi.org/library/data-centers-local-decisions
+Suggested citation: Gregory M. Newkirk, Ph.D.. (2026). Data centers: what local governments decide, and what the evidence shows (Report, version 1.0). Science and Freedom for Everyone Foundation. https://saferi.org/library/data-centers-local-decisions

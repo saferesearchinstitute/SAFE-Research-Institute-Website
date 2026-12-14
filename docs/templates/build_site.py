@@ -274,6 +274,8 @@ class Pub:
         self.license = meta.get("license") or ("CC0 1.0" if self.kind == "Model policy document" else "CC BY 4.0")
         self.version = meta.get("version") or f"Version of {long_date(self.updated)}"
         self.is_news = self.kind == "News"
+        # toc: "true" adds a linked table of contents and, in the PDF, puts the first section and the key findings on pages of their own
+        self.toc = meta.get("toc", "").lower() == "true"
         body = re.sub(r"^#\s+.*\n", "", body, count=1)
         # Editor's notes never ship: a draft preview drops them, a real build refuses.
         m = re.search(r"^##\s+Editor.s notes.*", body, re.S | re.M | re.I)
@@ -483,6 +485,11 @@ def page_html(p, prefix="../", img_base="", page_dir=None):
       <p class="cite-text">{p.citation()}</p>
     </section>
 """
+    if p.toc:
+        first, rest = split_first_section(body_html)
+        page_body = toc_html(p) + first + kf + rest
+    else:
+        page_body = kf + body_html
     watermark = '<div class="draft-banner" role="note">DRAFT. Not approved for publication. Do not share or cite.</div>\n' if p.draft else ""
     main = f"""<main id="main"{' class="is-draft"' if p.draft else ''}>
 {watermark}
@@ -504,7 +511,7 @@ def page_html(p, prefix="../", img_base="", page_dir=None):
 
 <div class="container">
   <div class="report-body">
-{kf}{body_html}
+{page_body}
 {refs}{cite}    <p class="report-note">{lic_text} The Foundation's names and logos are reserved. {DISCLOSURE}</p>
   </div>
 </div>
@@ -617,6 +624,31 @@ def place_pages(report, page_dir, draft, prefix="../../"):
     out[f"topics/{path}/index.html"] = simple_page(prefix, cfg.get("indexTitle", "All places"), cfg.get("indexIntro", ""), f"{SITE}/topics/{path}", main, draft)
     return out
 
+# ---------------------------------------------------------------- table of contents (toc: "true")
+
+def anchor_of(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+def toc_entries(p):
+    heads = [h for h in re.findall(r"^##\s+(.+?)\s*$", p.body_md, re.M)]
+    out = [(anchor_of(h), h) for h in heads]
+    if p.key_findings:
+        out.insert(1 if out else 0, ("kf", "Key findings"))
+    if p.references:
+        out.append(("references", "References"))
+    return out
+
+def toc_html(p, prefix_id="toc"):
+    items = "".join(f'<li><a href="#{a}">{inline(h)}</a></li>' for a, h in toc_entries(p))
+    return f'<nav class="pub-toc" aria-labelledby="{prefix_id}"><h2 id="{prefix_id}">Contents</h2><ul>{items}</ul></nav>\n'
+
+def split_first_section(body_html):
+    """Return (first section, rest): the body up to its second h2, and the remainder."""
+    starts = [m.start() for m in re.finditer(r"<h2[ >]", body_html)]
+    if len(starts) < 2:
+        return body_html, ""
+    return body_html[:starts[1]], body_html[starts[1]:]
+
 # ---------------------------------------------------------------- PDF and preview image
 
 PRINT_CSS = """
@@ -648,6 +680,8 @@ figcaption { font-size: 9pt; color: #676380; margin-top: 4pt; }
 code { font-family: inherit; }
 .key-findings { border: 1pt solid #DAD8E4; border-top: 3pt solid #93B7BD; padding: 10pt 14pt 4pt; margin-bottom: 14pt; break-inside: avoid; }
 .key-findings h2 { border: 0; margin: 0 0 6pt; padding: 0; }
+.pub-toc ul { margin-left: 0; list-style: none; } .pub-toc li { margin-bottom: 3pt; } .pub-toc a { text-decoration: none; }
+.page-start { break-before: page; } .page-own { break-after: page; } .page-start > h2:first-child, .page-start .key-findings { margin-top: 0; }
 .cite { border-top: 0.75pt solid #DAD8E4; margin-top: 18pt; padding-top: 10pt; font-size: 9pt; }
 .license { margin-top: 10pt; font-size: 9pt; color: #676380; }
 .cover { position: relative; overflow: hidden; width: 8.5in; height: 11in; background: #534A6D; color: #fff; padding: 0.9in 0.85in 0.7in; display: flex; flex-direction: column; justify-content: space-between; }
@@ -688,6 +722,12 @@ def build_pdf(p, browser, out_path, img_dir=None):
     if p.references:
         r, _ = md_to_html(p.references); refs = f"<h2>References</h2>{r}"
     who = ", ".join(p.authors) if p.authors else ORG
+    if p.toc:
+        first, rest = split_first_section(body_html)
+        pdf_body = (toc_html(p) + f'<div class="page-start">{first}</div>'
+                    + (f'<div class="page-start page-own">{kf}</div>' if kf else "") + f'<div class="page-start">{rest}</div>')
+    else:
+        pdf_body = kf + body_html
     stamp = '<div class="stamp">DRAFT</div>' if p.draft else ""
     mark_svg = re.sub(r"<svg ", '<svg class="mark" ', (ROOT / "img/logo-mark.svg").read_text(), count=1)
     notice = f'<div class="notice">{inline(p.notice_md)}</div>' if p.notice_md else ""
@@ -699,7 +739,7 @@ def build_pdf(p, browser, out_path, img_dir=None):
 <h1>{html.escape(p.title)}</h1>
 <p class="byline">{html.escape(who)}</p>
 <p class="docline">{html.escape(p.kind)}. Published {long_date(p.created)}. {html.escape(p.version)}. <a href="{p.url}">{p.url}</a></p>
-{kf}{body_html}{refs}
+{pdf_body}{refs}
 <p class="cite"><strong>Cite this.</strong> {p.citation()}</p>
 <p class="license"><a href="{lic_url}">{p.license}</a>. {lic_text} The Foundation's names and logos are reserved. {DISCLOSURE}</p></body></html>"""
     foot = f"""<div style="width:100%;font-family:Helvetica,Arial,sans-serif;font-size:7.5pt;color:#676380;padding:0 0.9in;white-space:nowrap;display:flex;justify-content:space-between;">
