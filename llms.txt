@@ -4,9 +4,13 @@
 
 Each document below is available as a web page, a PDF and a clean markdown file. The markdown links are listed here.
 
+## Newss
+
+- [New report: what local governments decide when a data center applies](https://saferi.org/library/news-2026-12-data-centers-report.md): The SAFE Research Institute has published its report on data centers: who decides what when a company applies to build one, and what public data shows about electricity, water, taxes, jobs and noise.
+
 ## Reports
 
-- [Data centers: what a county or city is deciding when one applies](https://saferi.org/library/data-centers-local-decisions.md): A data center application asks a county or city to decide about land, noise, water and local taxes, while the largest cost question, who pays for new power supply, is settled by state utility regulators.
+- [Data centers: what local governments decide, and what the evidence shows](https://saferi.org/library/data-centers-local-decisions.md): A data center application asks a county or city to decide about land, noise, water and local taxes, while the largest cost question, who pays for new power supply, is settled by state utility regulators.
 
 ## Model policy documents
 

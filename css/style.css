@@ -3362,3 +3362,10 @@ input[type="file"].is-invalid {
   .policy-card-body { display: block; }
   .policy-card-meta { margin: 8px 0 4px; }
 }
+
+/* table of contents on long reports (toc: "true") */
+.pub-toc { border: 1px solid var(--rule); padding: 16px 24px 8px; margin-bottom: 32px; }
+.report-body .pub-toc h2 { margin: 0 0 8px; font-size: 1.2rem; }
+.pub-toc ul { margin: 0 0 8px 0; padding: 0; list-style: none; }
+.pub-toc li { margin-bottom: 4px; }
+.home-news { margin-top: 16px; font-weight: 500; }
