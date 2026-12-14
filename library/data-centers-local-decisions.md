@@ -257,7 +257,7 @@ By type: 13 prohibitions above a size threshold (most often 25 megawatts), 7 tem
 | State | Jurisdiction | What the measure does | Type | Result confirmed on an official page |
 | --- | --- | --- | --- | --- |
 | California | City of Alhambra | Keeps the city's existing prohibition on data centers in every zone and requires a public vote to repeal it | Ban | Yes (county results; certification due in December) |
-| Florida | City of Edgewater | Charter amendment prohibiting new data centers, including cloud, artificial intelligence, cryptocurrency-mining and colocation facilities | Ban | Yes |
+| Florida | City of Edgewater | Charter amendment prohibiting new data centers, including cloud, artificial intelligence, cryptocurrency-mining and colocation facilities | Ban | No (unofficial tally) |
 | Illinois | City of Bloomington Township | Advisory question, adopted: supports a moratorium on large-scale data centers | Advisory (not binding) | Yes |
 | Illinois | Morgan County | Advisory question, adopted: supports county restrictions on data centers | Advisory (not binding) | No (unofficial tally) |
 | Kansas | City of Americus | Prohibits high-impact data centers and large battery storage systems | Ban | Yes |
@@ -266,27 +266,27 @@ By type: 13 prohibitions above a size threshold (most often 25 megawatts), 7 tem
 | Kansas | City of Ottawa | Prohibits data centers that use more than 25 megawatts | Ban above a size threshold | Yes |
 | Maine | Town of Brownfield | Pauses data centers of 5,000 square feet or more for 180 days, effective from September 16, 2026 | Temporary pause | Yes |
 | Maine | Town of Eliot | Pauses all data center applications for 180 days and directs town boards to draft rules | Temporary pause | Yes |
-| Maine | Town of Freedom | Temporary moratorium: no data center may be sited and town officials may not act on applications | Temporary pause | Yes |
+| Maine | Town of Freedom | Temporary moratorium: no data center may be sited and town officials may not act on applications | Temporary pause | No (unofficial tally) |
 | Maine | Town of North Berwick | Prohibits data centers of 25,000 square feet or more in every zoning district | Ban above a size threshold | Yes |
 | Maine | Town of Peru | Pauses all data center applications and permits for 180 days | Temporary pause | Yes |
 | Maine | Town of Sabattus | Pauses new or expanded data centers of 10,000 square feet or 20 megawatts or more until May 2, 2027 | Temporary pause | Yes |
 | Maine | Town of Wells | Pauses data centers of 100,000 square feet or more for 180 days, effective from June 16, 2026 | Temporary pause | Yes |
 | Maine | Town of Wiscasset | Pauses applications for new or expanded data centers for six months | Temporary pause | No (unofficial tally) |
-| New Jersey | Town of Belvidere | Advisory question, adopted: the town should pursue a prohibition on data centers when it re-examines its master plan | Advisory (not binding) | Yes |
+| New Jersey | Town of Belvidere | Advisory question, adopted: the town should pursue a prohibition on data centers when it re-examines its master plan | Advisory (not binding) | No (unofficial tally) |
 | Ohio | City of Conneaut | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | Yes |
-| Ohio | City of Defiance | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | Yes |
+| Ohio | City of Defiance | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | No (unofficial tally) |
 | Ohio | City of Grove City | Requires a citywide vote before any development of 50 acres or more or one using more than 20 megawatts | Approval or financial condition | Yes |
 | Ohio | City of Hubbard | Prohibits any data center of any size, including conversion of an existing building | Ban | Yes |
 | Ohio | City of Oregon | Charter amendment capping data centers at 25 megawatts | Ban above a size threshold | No (unofficial tally) |
-| Ohio | City of Pataskala | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | Yes |
-| Ohio | City of Piqua | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | Yes |
-| Ohio | City of Sunbury | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | Yes |
+| Ohio | City of Pataskala | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | No (unofficial tally) |
+| Ohio | City of Piqua | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | No (unofficial tally) |
+| Ohio | City of Sunbury | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | No (unofficial tally) |
 | Ohio | City of Trenton | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | No (unofficial tally) |
 | Ohio | City of Upper Sandusky | Charter amendment prohibiting data centers; the threshold is reported as 25 megawatts and was not confirmed | Ban above a size threshold | No (unofficial tally) |
 | Ohio | City of Urbana | Charter amendment prohibiting data centers, with an exception for small private facilities | Ban | No (unofficial tally) |
 | Ohio | Monroe Township | Adopts township zoning, giving the township land-use authority it did not have, including over a planned data center | Township zoning adopted | No (unofficial tally) |
 | Ohio | Sprigg Township | Adopts township zoning, giving the township land-use authority it did not have, including over a planned data center | Township zoning adopted | No (unofficial tally) |
-| Ohio | Village of Granville | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | Yes |
+| Ohio | Village of Granville | Charter amendment prohibiting data centers that draw more than 25 megawatts | Ban above a size threshold | No (unofficial tally) |
 | Ohio | Village of Perry | Requires a hyperscale data center seeking a tax abatement to post a bond first | Approval or financial condition | Yes |
 | Wisconsin | City of Janesville | Requires a citywide vote to approve any agreement worth more than $450 million at a city-owned former factory site | Approval or financial condition | Yes |
 
@@ -294,7 +294,7 @@ Sources: official county and town results pages where marked; otherwise a privat
 
 Fourteen other local measures on data centers were decided the same day and not adopted: six would have permitted a specific project or allowed data centers as a land use (five in Ohio, one in Nevada), one would have required an independent review before approval (North Dakota), and seven were advisory questions on whether to allow data centers (Illinois, New Jersey and Ohio).
 
-Three points for a reader comparing this table with other published counts. Ballotpedia counts 41 measures on that date and the private list counts 47; the six extra were placed on the agenda by local governing bodies in Kansas, Maine and New Jersey, and this table includes them. Ballotpedia's own list could not be opened, so which measures it counted was inferred from its published state and category totals. And 8 of the 33 results in the table rest on unofficial tallies, because the official county or town results pages could not be read when checked on December 14, 2026. All 33 are reported as adopted.
+Three points for a reader comparing this table with other published counts. Ballotpedia counts 41 measures on that date and the private list counts 47; the six extra were placed on the agenda by local governing bodies in Kansas, Maine and New Jersey, and this table includes them. Ballotpedia's own list could not be opened, so which measures it counted was inferred from its published state and category totals. And 16 of the 33 results in the table rest on unofficial tallies, because an official county or town results page showing the result could not be found or read when checked on December 14, 2026. All 33 are reported as adopted.
 
 ## Methods
 
